@@ -17,11 +17,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/farfarfun-ui/table.git"
+    "url": "git+https://github.com/farfarfun-ui/funui-table.git"
   },
-  "homepage": "https://github.com/farfarfun-ui/table#readme",
+  "homepage": "https://github.com/farfarfun-ui/funui-table#readme",
   "bugs": {
-    "url": "https://github.com/farfarfun-ui/table/issues"
+    "url": "https://github.com/farfarfun-ui/funui-table/issues"
   },
   "publishConfig": {
     "registry": "https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/",
