@@ -1,6 +1,6 @@
 {
   "name": "@farfarfun-ui/table",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "private": false,
   "type": "module",
   "description": "Configurable Element Plus Table wrapper for farfarfun-ui (MIT fork/successor of @pureadmin/table 3.3.0)",
@@ -67,7 +67,7 @@
     "vue": "^3.4.0"
   },
   "dependencies": {
-    "@farfarfun-ui/utils": "^0.1.6",
+    "@farfarfun-ui/utils": "^0.1.7",
     "sortablejs": "^1.15.6"
   },
   "devDependencies": {
