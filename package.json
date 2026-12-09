@@ -1,0 +1,89 @@
+{
+  "name": "@farfarfun-ui/table",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Configurable Element Plus Table wrapper for farfarfun-ui (MIT fork/successor of @pureadmin/table 3.3.0)",
+  "keywords": [
+    "farfarfun-ui",
+    "table",
+    "element-plus",
+    "typescript",
+    "el-table",
+    "vue3",
+    "vite",
+    "tsx"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farfarfun-ui/table.git"
+  },
+  "homepage": "https://github.com/farfarfun-ui/table#readme",
+  "bugs": {
+    "url": "https://github.com/farfarfun-ui/table/issues"
+  },
+  "publishConfig": {
+    "registry": "https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/",
+    "access": "restricted"
+  },
+  "main": "dist/index.umd.js",
+  "module": "dist/index.es.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.es.js",
+      "require": "./dist/index.umd.js"
+    },
+    "./volar": {
+      "types": "./volar.d.ts"
+    },
+    "./*": "./*"
+  },
+  "files": [
+    "dist",
+    "volar.d.ts",
+    "LICENSE",
+    "README.md"
+  ],
+  "style": "dist/style.css",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=12"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "test": "vitest run",
+    "build": "vite build && vue-tsc -p tsconfig.build.json",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.build.json",
+    "prepack": "pnpm run build"
+  },
+  "peerDependencies": {
+    "element-plus": "^2.0.0",
+    "vue": "^3.4.0"
+  },
+  "dependencies": {
+    "@farfarfun-ui/utils": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "@vitejs/plugin-vue-jsx": "^5.1.0",
+    "@vue/test-utils": "^2.4.6",
+    "element-plus": "^2.14.0",
+    "jsdom": "^26.0.0",
+    "resize-observer-polyfill": "^1.5.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vitest": "^3.2.4",
+    "vue": "^3.5.13",
+    "vue-tsc": "^3.2.5"
+  },
+  "funbuild": {
+    "latest-packages": [
+      "@farfarfun-ui/utils"
+    ]
+  }
+}
