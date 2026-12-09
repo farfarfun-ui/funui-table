@@ -1,7 +1,7 @@
 import { mount } from "@vue/test-utils";
 import { describe, expect, it, test, vi } from "vitest";
 import { nextTick, type VNode, reactive, ref } from "vue";
-import { PureTable, type PaginationProps } from "../packages";
+import { PureTable, type PaginationProps } from "../src";
 
 const _mount = (render: () => VNode) => {
   return mount(render, {

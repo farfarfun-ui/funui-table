@@ -8,7 +8,7 @@ export default defineConfig({
   publicDir: false,
   build: {
     lib: {
-      entry: resolve(import.meta.dirname, "packages/index.ts"),
+      entry: resolve(import.meta.dirname, "src/index.ts"),
       name: "PureTable",
       fileName: format => `index.${format}.js`,
       cssFileName: "style"
