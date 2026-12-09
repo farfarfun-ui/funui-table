@@ -1,5 +1,6 @@
 import type { App } from "vue";
 import Table from "./components/table";
+import TableBar from "./components/bar";
 import type { PureTableInstallOptions } from "./types";
 
 import "element-plus/theme-chalk/dark/css-vars.css";
@@ -7,14 +8,23 @@ import "element-plus/es/components/table/style/css";
 import "element-plus/es/components/loading/style/css";
 import "element-plus/es/components/pagination/style/css";
 
+export const PureTableBar = Object.assign(TableBar, {
+  install: (app: App) => {
+    app.component(TableBar.name!, TableBar);
+  }
+});
+
 export const PureTable = Object.assign(Table, {
   install: (app: App, options?: PureTableInstallOptions) => {
     app.component(Table.name, Table);
+    app.component(TableBar.name!, TableBar);
     app.provide("locale", options ?? { locale: null, i18n: null, ssr: false });
   }
 });
 
 export default PureTable;
+
+export type { PureTableBarLocale, PureTableBarProps } from "./components/bar/types";
 
 export type {
   TableColumnFilterPlacement,

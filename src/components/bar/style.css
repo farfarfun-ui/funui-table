@@ -1,0 +1,119 @@
+.table-toolbar,
+.table-tools,
+.table-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.table-toolbar {
+  justify-content: space-between;
+  gap: 8px 16px;
+  min-height: 56px;
+  padding: 12px 8px;
+}
+
+.table-actions {
+  margin-inline-end: 4px;
+}
+
+.table-tool {
+  appearance: none;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  color: var(--el-text-color-regular, #606266);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.table-tool:hover,
+.table-tool:focus-visible {
+  color: var(--el-color-primary);
+  background: var(--el-fill-color-light);
+}
+
+.table-tool svg {
+  width: 16px;
+  height: 16px;
+}
+
+.funui-table-bar-wrap {
+  width: 100%;
+  padding: 0 8px 8px;
+  background: var(--el-bg-color);
+}
+
+.funui-table-bar-wrap--fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 2002;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.funui-table-bar__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.funui-table-bar__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3px 11px;
+  border-bottom: 1px solid var(--el-border-color-lighter, #dcdfe6);
+}
+
+.funui-table-bar__list {
+  padding: 6px 0 6px 11px;
+}
+
+.funui-table-bar__row {
+  display: flex;
+  align-items: center;
+}
+
+.funui-table-bar__drag {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.funui-table-bar__drag--grab {
+  cursor: grab;
+}
+
+.funui-table-bar__drag--nodrop {
+  cursor: no-drop;
+  opacity: 0.45;
+}
+
+.funui-table-bar__label {
+  display: inline-block;
+  width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@keyframes funui-table-bar-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.funui-table-bar__spin {
+  animation: funui-table-bar-spin 0.6s linear infinite;
+}

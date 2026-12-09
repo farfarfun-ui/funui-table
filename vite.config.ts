@@ -15,12 +15,13 @@ export default defineConfig({
     },
     rollupOptions: {
       treeshake: true,
-      external: ["vue", "element-plus", "@farfarfun-ui/utils"],
+      external: ["vue", "element-plus", "@farfarfun-ui/utils", "sortablejs"],
       output: {
         globals: {
           vue: "Vue",
           "element-plus": "ElementPlus",
-          "@farfarfun-ui/utils": "FarfarfunUiUtils"
+          "@farfarfun-ui/utils": "FarfarfunUiUtils",
+          sortablejs: "Sortable"
         },
         exports: "named"
       }

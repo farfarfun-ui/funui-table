@@ -1,7 +1,7 @@
 import { mount } from "@vue/test-utils";
 import { describe, expect, it, test, vi } from "vitest";
 import { nextTick, type VNode, reactive, ref } from "vue";
-import { PureTable, type PaginationProps } from "../src";
+import { PureTable, PureTableBar, type PaginationProps } from "../src";
 
 const _mount = (render: () => VNode) => {
   return mount(render, {
@@ -91,6 +91,28 @@ describe("PureTable", () => {
     ));
     await nextTick();
     expect(tableRef.value.getTableRef()).toBeDefined();
+    wrapper.unmount();
+  });
+
+  test("PureTableBar renders title, emits refresh and fullscreen without vue-i18n", async () => {
+    const onRefresh = vi.fn();
+    const onFullscreen = vi.fn();
+    const wrapper = _mount(() => (
+      <PureTableBar
+        title="Users"
+        columns={columns}
+        onRefresh={onRefresh}
+        onFullscreen={onFullscreen}
+      />
+    ));
+    await nextTick();
+    expect(wrapper.find(".funui-table-bar__title").text()).toBe("Users");
+    const refreshBtn = wrapper.find('button[aria-label="刷新"]');
+    await refreshBtn.trigger("click");
+    expect(onRefresh).toHaveBeenCalledTimes(1);
+    const fsBtn = wrapper.find('button[aria-label="全屏"]');
+    await fsBtn.trigger("click");
+    expect(onFullscreen).toHaveBeenCalledWith(true);
     wrapper.unmount();
   });
 });
