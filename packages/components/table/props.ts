@@ -4,6 +4,7 @@ import defaultProps from "element-plus/es/components/table/src/table/defaults";
 
 // https://github.com/pure-admin/pure-admin-table/blob/main/packages/types/table-props.ts
 export default {
+  ...defaultProps,
   tableKey: {
     type: [String, Number] as PropType<string | number>,
     default: "0"
@@ -29,7 +30,7 @@ export default {
     default: ""
   },
   showOverflowTooltip: {
-    type: Boolean,
+    type: [Boolean, Object] as PropType<boolean | Record<string, any>>,
     default: false
   },
   rowHoverBgColor: {
@@ -64,6 +65,5 @@ export default {
   locale: {
     type: [String, Object] as PropType<DefaultLanguage | Language>,
     default: ""
-  },
-  ...defaultProps
+  }
 };
