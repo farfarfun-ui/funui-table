@@ -10,7 +10,7 @@ export default defineConfig({
     },
     clearMocks: true,
     environment: "jsdom",
-    setupFiles: ["./vitest.setup.ts"],
-    include: ["__tests__/*.test.{js,ts,tsx}"]
+    setupFiles: ["./test/setup.ts"],
+    include: ["test/**/*.test.{js,ts,tsx}"]
   }
 });
